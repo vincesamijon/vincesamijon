@@ -1761,6 +1761,21 @@ html[data-theme="light"] .technology-mark--claude {
   transition: transform 320ms ease;
 }
 
+.project-logo.project-logo--bentig {
+  object-fit: contain;
+  padding: 0.1rem;
+  transform: none;
+}
+
+.project-logo-frame--bentig {
+  border-radius: 50%;
+  background: transparent;
+}
+
+.project-card:hover .project-logo--bentig {
+  transform: none;
+}
+
 .project-card:hover .project-logo-frame {
   transform: translateY(-2px);
   border-color: #e6ce91;
@@ -1911,6 +1926,54 @@ html[data-theme="light"] .technology-mark--claude {
 
 .project-card.will-reveal.is-visible:nth-child(3) {
   transition-delay: 180ms;
+}
+
+.project-card--wide {
+  grid-column: 1 / -1;
+}
+
+.project-card--wide .project-identity {
+  max-width: 720px;
+}
+
+.project-court-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 1.15rem 0 1rem;
+}
+
+.project-court-gallery figure {
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid rgba(230, 207, 151, 0.24);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.project-court-gallery img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: top;
+  transition: transform 320ms ease;
+}
+
+.project-court-gallery figcaption {
+  padding: 0.48rem 0.62rem;
+  color: rgba(238, 234, 215, 0.68);
+  font-size: 0.65rem;
+  letter-spacing: 0.04em;
+}
+
+.project-card--wide:hover .project-court-gallery img {
+  transform: scale(1.015);
+}
+
+.project-card.will-reveal.is-visible:nth-child(4) {
+  transition-delay: 270ms;
 }
 
 .project-card.will-reveal.is-visible:hover {
@@ -2995,6 +3058,10 @@ html[data-theme="light"] .technology-mark--claude {
   }
 
   .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-court-gallery {
     grid-template-columns: 1fr;
   }
 
