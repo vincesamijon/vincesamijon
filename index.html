@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F4F5F0">
+  <meta name="description" content="The personal portfolio of John Vince Samijon, a Computer Science student and digital creator.">
+  <title>John Vince Samijon | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="welcome-screen" id="welcome" aria-labelledby="welcome-title">
+      <div class="ambient-particles" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <button class="theme-toggle theme-toggle--welcome" type="button" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false">
+        <svg class="theme-icon theme-icon--moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.2 15.3A8.3 8.3 0 0 1 8.7 3.8 8.5 8.5 0 1 0 20.2 15.3Z"/></svg>
+        <svg class="theme-icon theme-icon--sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+        <span class="theme-toggle-label">Night mode</span>
+      </button>
+      <div class="welcome-ornament welcome-ornament--top" aria-hidden="true"></div>
+      <div class="welcome-ornament welcome-ornament--bottom" aria-hidden="true"></div>
+      <div class="welcome-layout">
+        <div class="welcome-visual">
+          <div class="welcome-portrait-stage">
+            <span class="welcome-portrait-orbit welcome-portrait-orbit--one" aria-hidden="true"></span>
+            <span class="welcome-portrait-orbit welcome-portrait-orbit--two" aria-hidden="true"></span>
+            <span class="welcome-portrait-glow" aria-hidden="true"></span>
+            <button class="portrait-frame portrait-frame--welcome welcome-profile-button" id="welcome-profile-next" type="button" aria-label="Show next welcome profile photo">
+              <img class="welcome-carousel-photo is-active" src="images/image.png" alt="John Vince outdoors in a green mountain landscape" data-photo="0">
+              <img class="welcome-carousel-photo" src="images/image2.jpeg" alt="John Vince taking a mirror selfie" data-photo="1" aria-hidden="true">
+              <img class="welcome-carousel-photo" src="images/image3.jpeg" alt="John Vince at an event" data-photo="2" aria-hidden="true">
+            </button>
+          </div>
+          <div class="welcome-profile-caption">
+            <p class="welcome-profile-name">John Vince Samijon</p>
+            <div class="welcome-carousel-indicators" role="group" aria-label="Choose a welcome profile photo">
+              <button class="welcome-carousel-indicator is-active" type="button" aria-label="Show welcome photo 1" aria-pressed="true" data-slide="0"></button>
+              <button class="welcome-carousel-indicator" type="button" aria-label="Show welcome photo 2" aria-pressed="false" data-slide="1"></button>
+              <button class="welcome-carousel-indicator" type="button" aria-label="Show welcome photo 3" aria-pressed="false" data-slide="2"></button>
+            </div>
+          </div>
+        </div>
+        <div class="welcome-copy">
+          <p class="eyebrow welcome-eyebrow">Welcome to my world</p>
+          <h1 id="welcome-title">Hello, I'm <span>Vince.</span></h1>
+          <p class="welcome-role">Computer Science Student &amp; Digital Creator</p>
+          <p class="welcome-subtitle">I love building websites and mobile applications, exploring technology, and transforming creative ideas into meaningful digital experiences.</p>
+          <div class="welcome-actions">
+            <button class="gold-button welcome-button" id="enter-portfolio" type="button">
+              Explore My Portfolio
+              <span class="button-arrow" aria-hidden="true">→</span>
+            </button>
+            <a class="welcome-about-link" id="welcome-about-link" href="#about">Get to Know Me <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+      <nav class="welcome-interests" aria-label="Areas of interest">
+        <a class="welcome-interest" href="#skill-web-development">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m8 8-5 4 5 4M16 8l5 4-5 4M14 5l-4 14"/></svg>
+          <span>Web Development</span>
+        </a>
+        <span class="welcome-interest-divider" aria-hidden="true"></span>
+        <a class="welcome-interest" href="#skill-mobile-applications">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2"/><path d="M10 5h4M11 18.5h2"/></svg>
+          <span>Mobile Applications</span>
+        </a>
+        <span class="welcome-interest-divider" aria-hidden="true"></span>
+        <a class="welcome-interest" href="#skill-ai-productivity">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m12 2 1.7 6.3L20 10l-6.3 1.7L12 18l-1.7-6.3L4 10l6.3-1.7L12 2ZM19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15Z"/></svg>
+          <span>AI-Assisted Creativity</span>
+        </a>
+      </nav>
+    </section>
+
+    <div class="portfolio" id="portfolio" hidden aria-hidden="true">
+      <div class="ambient-particles" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <header class="site-header">
+        <a class="wordmark" href="#home" aria-label="John Vince Abuloc Samijon, home">
+          <img class="wordmark-avatar" src="images/jvas.webp" alt="">
+          <span class="wordmark-title">John Vince Abuloc Samijon</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Open navigation">
+          <span></span><span></span>
+        </button>
+        <nav class="site-navigation" id="site-navigation" aria-label="Main navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About Me</a>
+          <a href="#skills">Technical Skills</a>
+          <a href="#content-creation">Content Creation</a>
+          <a href="#projects">Projects</a>
+          <a href="#education">Education</a>
+          <a href="#achievements">Achievements</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button class="theme-toggle theme-toggle--header" type="button" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="theme-icon theme-icon--moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.2 15.3A8.3 8.3 0 0 1 8.7 3.8 8.5 8.5 0 1 0 20.2 15.3Z"/></svg>
+          <svg class="theme-icon theme-icon--sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+          <span class="theme-toggle-label">Night mode</span>
+        </button>
+      </header>
+
+      <section class="hero-section page-section" id="home" aria-labelledby="home-title" tabindex="-1">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Computer Science Student &amp; Digital Creator</p>
+          <h1 class="hero-motto" id="home-title">Built by hardships,<br><span>guided by faith,</span><br><span>driven by dreams.</span></h1>
+          <p class="hero-description">Hello, I'm John Vince! I enjoy creating websites and mobile applications, turning ideas into functional digital experiences. I'm passionate about exploring technology, designing meaningful interfaces, and continuously expanding my knowledge through hands-on projects.</p>
+          <div class="interest-links" aria-label="Areas of interest">
+            <a class="interest-chip" href="#skill-web-development">Web Development</a>
+            <a class="interest-chip" href="#skill-mobile-applications">Mobile Applications</a>
+            <a class="interest-chip" href="#skill-ai-productivity">AI-Assisted Creativity</a>
+          </div>
+          <a class="text-link" href="#about">Discover more <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-portrait-wrap">
+          <div class="profile-carousel">
+            <button class="portrait-frame portrait-frame--hero profile-image-button" id="profile-next" type="button" aria-label="Show next profile photo">
+              <img class="carousel-photo is-active" src="images/image.png" alt="John Vince outdoors in a green mountain landscape" data-photo="0">
+              <img class="carousel-photo is-stack-one" src="images/image2.jpeg" alt="John Vince taking a mirror selfie" data-photo="1" aria-hidden="true">
+              <img class="carousel-photo is-stack-two" src="images/image3.jpeg" alt="John Vince at an event" data-photo="2" aria-hidden="true">
+            </button>
+            <div class="carousel-indicators" role="group" aria-label="Choose a profile photo">
+              <button class="carousel-indicator is-active" type="button" aria-label="Show profile photo 1" aria-pressed="true" data-slide="0"></button>
+              <button class="carousel-indicator" type="button" aria-label="Show profile photo 2" aria-pressed="false" data-slide="1"></button>
+              <button class="carousel-indicator" type="button" aria-label="Show profile photo 3" aria-pressed="false" data-slide="2"></button>
+            </div>
+          </div>
+        </div>
+        <a class="scroll-cue" href="#about"><span></span> Scroll to explore</a>
+      </section>
+
+      <section class="content-section page-section" id="about" aria-labelledby="about-title" tabindex="-1">
+        <div class="section-heading about-heading">
+          <p class="eyebrow">01 — A little introduction</p>
+          <h2 id="about-title">Get to Know <span>Me</span></h2>
+          <p class="section-intro">A little story about who I am.</p>
+        </div>
+        <div class="about-layout">
+          <div class="about-copy">
+            <p>I'm John Vince Samijon, a third-year Bachelor of Science in Computer Science student at Bohol Island State University – Calape Campus.</p>
+            <p>Originally from Bentig, Calape, Bohol, I enjoy exploring technology, especially creating websites and mobile applications.</p>
+            <p>Outside programming, I love singing and playing volleyball. I also enjoy experimenting with AI-powered tools to create digital content and explore new creative possibilities.</p>
+            <p>I believe that learning becomes more meaningful when ideas are transformed into something useful and tangible.</p>
+          </div>
+          <div class="about-facts" aria-label="Personal highlights">
+            <article class="fact-card">
+              <span class="fact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21zM4 5.5v13A2.5 2.5 0 0 1 6.5 16H20M8 7h8M8 10h6"/></svg>
+              </span>
+              <div><p>Education</p><h3>BS Computer Science <span>– BISU Calape</span></h3></div>
+            </article>
+            <article class="fact-card">
+              <span class="fact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              </span>
+              <div><p>Hometown</p><h3>Bentig, Calape, Bohol</h3></div>
+            </article>
+            <article class="fact-card">
+              <span class="fact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="m8 8-5 4 5 4M16 8l5 4-5 4M14 5l-4 14"/></svg>
+              </span>
+              <div><p>Main Interest</p><h3>Web and Mobile Application Development</h3></div>
+            </article>
+            <article class="fact-card">
+              <span class="fact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M5 6.5c4 1 6 4 7 9M19 7c-4 1-7 4-8 9M5 16c3-1 6-1 9 2"/></svg>
+              </span>
+              <div><p>Hobbies</p><h3>Singing and Volleyball</h3></div>
+            </article>
+            <article class="fact-card">
+              <span class="fact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="16" rx="2"/><path d="M8 3v4M16 3v4M3.5 9h17M8 13h.01M12 13h.01M16 13h.01M8 17h.01M12 17h.01"/></svg>
+              </span>
+              <div>
+                <p>Birthday &amp; Age</p>
+                <h3><time class="fact-birthdate" datetime="2005-06-24">June 24, 2005</time><span class="fact-age">21 years old</span></h3>
+              </div>
+            </article>
+            <article class="fact-card">
+              <span class="fact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="m12 3 1.6 5.4L19 10l-5.4 1.6L12 17l-1.6-5.4L5 10l5.4-1.6L12 3ZM19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15Z"/></svg>
+              </span>
+              <div><p>Creative Interest</p><h3>AI-Assisted Video Creation</h3></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section content-section--tinted page-section" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading">
+          <p class="eyebrow">02 — Tools I explore and use</p>
+          <h2 id="skills-title">My Technical <span>Skills</span></h2>
+          <p class="section-intro">Technologies and tools I explore and use in building digital experiences.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-category" id="skill-web-development" tabindex="-1">
+            <div class="skill-category-heading"><span class="category-mark" aria-hidden="true">&lt;/&gt;</span><h3>Web Development</h3></div>
+            <ul class="technology-list">
+              <li><span class="technology-mark technology-mark--html" aria-hidden="true">5</span>HTML</li>
+              <li><span class="technology-mark technology-mark--css" aria-hidden="true">3</span>CSS</li>
+              <li><span class="technology-mark technology-mark--js" aria-hidden="true">JS</span>JavaScript</li>
+              <li><span class="technology-mark technology-mark--logo" aria-hidden="true"><img src="assets/skill-icons/php.svg" alt=""></span>PHP</li>
+            </ul>
+          </article>
+          <article class="skill-category" id="skill-mobile-applications" tabindex="-1">
+            <div class="skill-category-heading"><span class="category-mark" aria-hidden="true">✦</span><h3>Mobile Application Development</h3></div>
+            <ul class="technology-list">
+              <li><span class="technology-mark technology-mark--flutter" aria-hidden="true">F</span>Flutter</li>
+              <li><span class="technology-mark technology-mark--dart" aria-hidden="true">D</span>Dart</li>
+              <li><span class="technology-mark technology-mark--java" aria-hidden="true">J</span>Java</li>
+            </ul>
+          </article>
+          <article class="skill-category" id="skill-backend">
+            <div class="skill-category-heading"><span class="category-mark" aria-hidden="true">⌘</span><h3>Backend and Database</h3></div>
+            <ul class="technology-list">
+              <li><span class="technology-mark technology-mark--supabase" aria-hidden="true">S</span>Supabase</li>
+              <li><span class="technology-mark technology-mark--sql" aria-hidden="true"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.66 3.58 3 8 3 .72 0 1.42-.04 2.08-.11M20 5v3M4 11v6c0 1.66 3.58 3 8 3 .72 0 1.42-.04 2.08-.11M20 11v6c0 1.66-1.6 2.56-3.5 2.86"/><circle cx="18" cy="16" r="3"/></svg></span>SQL</li>
+            </ul>
+          </article>
+          <article class="skill-category" id="skill-ai-productivity" tabindex="-1">
+            <div class="skill-category-heading"><span class="category-mark" aria-hidden="true">✳</span><h3>AI Productivity Tools</h3></div>
+            <ul class="technology-list">
+              <li><span class="technology-mark technology-mark--chatgpt" aria-hidden="true">AI</span>ChatGPT</li>
+              <li><span class="technology-mark technology-mark--claude" aria-hidden="true">C</span>Claude</li>
+              <li><span class="technology-mark technology-mark--google-flow" aria-hidden="true">G</span>Google Flow</li>
+            </ul>
+          </article>
+          <article class="skill-category" id="skill-creative-tools">
+            <div class="skill-category-heading"><span class="category-mark" aria-hidden="true">✦</span><h3>Design &amp; Video Editing</h3></div>
+            <ul class="technology-list">
+              <li><span class="technology-mark technology-mark--logo" aria-hidden="true"><img src="assets/skill-icons/canva.svg" alt=""></span>Canva</li>
+              <li><span class="technology-mark technology-mark--capcut" aria-hidden="true">CC</span>CapCut</li>
+            </ul>
+          </article>
+          <article class="skill-category" id="skill-office-tools">
+            <div class="skill-category-heading"><span class="category-mark" aria-hidden="true">▤</span><h3>Office &amp; Productivity</h3></div>
+            <ul class="technology-list">
+              <li><span class="technology-mark technology-mark--logo" aria-hidden="true"><img src="assets/skill-icons/microsoftword.svg" alt=""></span>Microsoft Word</li>
+              <li><span class="technology-mark technology-mark--logo" aria-hidden="true"><img src="assets/skill-icons/microsoftpowerpoint.svg" alt=""></span>PowerPoint</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section content-section--creator page-section" id="content-creation" aria-labelledby="creator-title">
+        <div class="creator-layout">
+          <div class="creator-copy">
+            <p class="eyebrow">03 — Digital storytelling</p>
+            <h2 id="creator-title">AI-Assisted <span>Content Creation</span></h2>
+            <p>Beyond software development, I explore AI-powered creative tools to produce engaging promotional videos and visual content. As a TikTok affiliate creator, I create AI-generated product commercials that combine digital creativity and technology.</p>
+          </div>
+          <div class="creator-media">
+            <p class="creator-media-label">TikTok creator content</p>
+            <div class="creator-media-grid">
+              <figure class="creator-shot">
+                <button class="creator-preview" type="button" aria-label="View TikTok creator profile screenshot enlarged">
+                  <img src="images/image4.jpeg" alt="TikTok creator profile screenshot">
+                  <span class="creator-zoom" aria-hidden="true">View full image ↗</span>
+                </button>
+                <figcaption>Creator Profile</figcaption>
+              </figure>
+              <figure class="creator-shot">
+                <button class="creator-preview" type="button" aria-label="View TikTok creator analytics screenshot enlarged">
+                  <img src="images/image5.jpeg" alt="TikTok creator analytics screenshot">
+                  <span class="creator-zoom" aria-hidden="true">View full image ↗</span>
+                </button>
+                <figcaption>Creator Analytics</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section page-section" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <p class="eyebrow">04 — Selected work</p>
+          <h2 id="projects-title">Recent <span>Projects</span></h2>
+          <p class="section-intro">A showcase of applications I've developed, combining programming, creativity, and practical solutions.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-card-top">
+              <span class="project-number">01</span>
+              <span class="project-kicker">Mobile application</span>
+            </div>
+            <div class="project-identity">
+              <div class="project-logo-frame">
+                <img class="project-logo" src="images/classtrack-icon.jpeg" alt="ClassTrack application logo" loading="lazy" decoding="async">
+              </div>
+              <div class="project-title-group">
+                <h3>ClassTrack</h3>
+                <p class="project-category">Student Record and Attendance Management System</p>
+              </div>
+            </div>
+            <p class="project-description">ClassTrack is a mobile application designed to help instructors organize courses, manage student records, and monitor attendance for individual class meetings through a centralized platform.</p>
+            <ul class="project-technologies" aria-label="Technologies used">
+              <li><span class="project-tech-icon project-tech-icon--flutter" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.2 2 4 12.2l3.2 3.2L20.8 2h-6.6ZM14.2 12.1l-3.3 3.3 3.3 3.3 3.3-3.3-3.3-3.3ZM7.2 19.1l3.3-3.3 3.3 3.3-3.3 3.3-3.3-3.3Z"/></svg></span>Flutter</li>
+              <li><span class="project-tech-icon project-tech-icon--dart" aria-hidden="true">D</span>Dart</li>
+              <li><span class="project-tech-icon project-tech-icon--supabase" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13.5 2.8 4 14.2h7.1l-.7 7 9.6-11.4h-7.1l.6-7Z"/></svg></span>Supabase</li>
+            </ul>
+            <a class="project-demo-link" href="https://drive.google.com/file/d/1nmf6Cszl04fn8G6z04fC-GmZtwh16W9p/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+              <span>Watch Demo</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </article>
+          <article class="project-card">
+            <div class="project-card-top">
+              <span class="project-number">02</span>
+              <span class="project-kicker">BinSmart Home</span>
+            </div>
+            <div class="project-identity">
+              <div class="project-logo-frame">
+                <img class="project-logo" src="images/user-app-icon.jpeg" alt="BinSmart Home User App logo" loading="lazy" decoding="async">
+              </div>
+              <div class="project-title-group">
+                <h3>BinSmart Home <span>– User App</span></h3>
+                <p class="project-category">E-commerce Consumer Application</p>
+              </div>
+            </div>
+            <p class="project-description">BinSmart Home is a customer-facing e-commerce mobile application that allows users to explore home appliance products, manage their shopping activities, and process orders through an integrated digital shopping experience.</p>
+            <ul class="project-technologies" aria-label="Technologies used">
+              <li><span class="project-tech-icon project-tech-icon--flutter" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.2 2 4 12.2l3.2 3.2L20.8 2h-6.6ZM14.2 12.1l-3.3 3.3 3.3 3.3 3.3-3.3-3.3-3.3ZM7.2 19.1l3.3-3.3 3.3 3.3-3.3 3.3-3.3-3.3Z"/></svg></span>Flutter</li>
+              <li><span class="project-tech-icon project-tech-icon--dart" aria-hidden="true">D</span>Dart</li>
+              <li><span class="project-tech-icon project-tech-icon--supabase" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13.5 2.8 4 14.2h7.1l-.7 7 9.6-11.4h-7.1l.6-7Z"/></svg></span>Supabase</li>
+              <li><span class="project-tech-icon project-tech-icon--paymongo" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18M7 15h4"/></svg></span>PayMongo</li>
+            </ul>
+            <a class="project-demo-link" href="https://drive.google.com/file/d/1uze9rDcSuMVtLvPCrG7j1Xue5lljQqCH/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+              <span>Watch Demo</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </article>
+          <article class="project-card">
+            <div class="project-card-top">
+              <span class="project-number">03</span>
+              <span class="project-kicker">BinSmart Home</span>
+            </div>
+            <div class="project-identity">
+              <div class="project-logo-frame">
+                <img class="project-logo" src="images/admin-app-icon.jpeg" alt="BinSmart Home Admin App logo" loading="lazy" decoding="async">
+              </div>
+              <div class="project-title-group">
+                <h3>BinSmart Home <span>– Admin App</span></h3>
+                <p class="project-category">E-commerce Administrative Application</p>
+              </div>
+            </div>
+            <p class="project-description">BinSmart Home Admin is an administrative mobile application developed to manage the e-commerce platform's operations, including product and order management. It works alongside the consumer application through a shared Supabase backend.</p>
+            <ul class="project-technologies" aria-label="Technologies used">
+              <li><span class="project-tech-icon project-tech-icon--flutter" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.2 2 4 12.2l3.2 3.2L20.8 2h-6.6ZM14.2 12.1l-3.3 3.3 3.3 3.3 3.3-3.3-3.3-3.3ZM7.2 19.1l3.3-3.3 3.3 3.3-3.3 3.3-3.3-3.3Z"/></svg></span>Flutter</li>
+              <li><span class="project-tech-icon project-tech-icon--dart" aria-hidden="true">D</span>Dart</li>
+              <li><span class="project-tech-icon project-tech-icon--supabase" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13.5 2.8 4 14.2h7.1l-.7 7 9.6-11.4h-7.1l.6-7Z"/></svg></span>Supabase</li>
+            </ul>
+            <a class="project-demo-link" href="https://drive.google.com/file/d/1nM5WAp0AAmHdJf225WbsAlUZfyiOI0cr/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+              <span>Watch Demo</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section content-section--tinted page-section" id="education" aria-labelledby="education-title">
+        <div class="section-heading">
+          <p class="eyebrow">05 — Learning journey</p>
+          <h2 id="education-title">Educa<span>tion</span></h2>
+          <p class="section-intro">The schools and milestones that have shaped my academic journey.</p>
+        </div>
+        <div class="education-timeline">
+          <article class="education-item">
+            <span class="education-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11v5c3.5 2.5 8.5 2.5 12 0v-5M22 9v6"/></svg>
+            </span>
+            <div class="education-details">
+              <p class="education-level">Tertiary</p>
+              <h3>Bohol Island State University – Calape Campus</h3>
+              <p>Bachelor of Science in Computer Science</p>
+              <span class="education-period">Third Year – Present</span>
+            </div>
+          </article>
+          <article class="education-item">
+            <span class="education-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 10h.01M15 10h.01M9 14h.01M15 14h.01M10 21v-3h4v3"/></svg>
+            </span>
+            <div class="education-details">
+              <p class="education-level">Senior High School</p>
+              <h3>Calape National High School</h3>
+              <span class="education-period">2022–2024</span>
+            </div>
+          </article>
+          <article class="education-item">
+            <span class="education-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 10h.01M15 10h.01M9 14h.01M15 14h.01M10 21v-3h4v3"/></svg>
+            </span>
+            <div class="education-details">
+              <p class="education-level">Junior High School</p>
+              <h3>Calape National High School</h3>
+              <span class="education-period">2017–2022</span>
+            </div>
+          </article>
+          <article class="education-item">
+            <span class="education-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 10h.01M15 10h.01M9 14h.01M15 14h.01M10 21v-3h4v3"/></svg>
+            </span>
+            <div class="education-details">
+              <p class="education-level">Elementary</p>
+              <h3>Calape Central Elementary School</h3>
+              <span class="education-period">2011–2017</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section achievements-section page-section" id="achievements" aria-labelledby="achievements-title">
+        <div class="section-heading">
+          <p class="eyebrow">06 — Academic milestones</p>
+          <h2 id="achievements-title">Academic Honors <span>&amp; Achievements</span></h2>
+          <p class="section-intro">Recognizing my dedication, consistency, and academic journey.</p>
+        </div>
+        <div class="achievement-grid">
+          <article class="achievement-card">
+            <span class="achievement-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M8 4h8v4a4 4 0 0 1-8 0V4ZM8 6H5v2a4 4 0 0 0 4 4M16 6h3v2a4 4 0 0 1-4 4M12 12v5M8 21h8M9 17h6v4H9z"/></svg>
+            </span>
+            <div><p class="achievement-label">Junior High School · Calape National High School</p><h3>Consistent Honor Student</h3></div>
+          </article>
+          <article class="achievement-card">
+            <span class="achievement-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="m9 12-1 9 4-2 4 2-1-9M10 8l1.3 1.3L14 7"/></svg>
+            </span>
+            <div><p class="achievement-label">Grade 11 · Senior High School</p><h3>With High Honors</h3></div>
+          </article>
+          <article class="achievement-card">
+            <span class="achievement-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="m9 12-1 9 4-2 4 2-1-9M10 8l1.3 1.3L14 7"/></svg>
+            </span>
+            <div><p class="achievement-label">Grade 12 · Senior High School</p><h3>With High Honors</h3></div>
+          </article>
+          <article class="achievement-card">
+            <span class="achievement-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3Z"/></svg>
+            </span>
+            <div><p class="achievement-label">Senior High School Graduation</p><h3>Top 5 Graduate</h3></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section content-section--tinted contact-section page-section" id="contact" aria-labelledby="contact-title">
+        <div class="section-heading contact-heading">
+          <p class="eyebrow">07 — Get in touch</p>
+          <h2 id="contact-title">Let's <span>Connect</span></h2>
+          <p class="section-intro">Have a question, an idea, or simply want to connect? I'd be happy to hear from you.</p>
+        </div>
+        <div class="contact-layout">
+          <div class="contact-details">
+            <article class="contact-card">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              </span>
+              <div><p>Location</p><h3>Bentig, Calape, Bohol</h3></div>
+            </article>
+            <a class="contact-card contact-card--link" href="mailto:jv.samijon@gmail.com">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              </span>
+              <div><p>Personal Email</p><h3>jv.samijon@gmail.com</h3></div>
+              <span class="contact-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="contact-card contact-card--link" href="mailto:johnvince.samijon@bisu.edu.ph">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              </span>
+              <div><p>University Email</p><h3>johnvince.samijon@bisu.edu.ph</h3></div>
+              <span class="contact-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="contact-card contact-card--link contact-card--phone" id="phone-contact" data-phone="" hidden>
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M7 3H4a1 1 0 0 0-1 1c0 9.4 7.6 17 17 17a1 1 0 0 0 1-1v-3l-5-2-2 3a14 14 0 0 1-5-3 14 14 0 0 1-3-5l3-2-2-5Z"/></svg>
+              </span>
+              <div><p>Phone</p><h3 class="contact-phone-value"></h3></div>
+              <span class="contact-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="social-block">
+              <p class="social-heading">Social profiles</p>
+              <div class="social-links">
+                <a class="social-link" data-profile-name="Instagram" data-profile-url="https://www.instagram.com/binsoey?knvt=MTlwemxsczBnOWtlYg=="><span>Instagram</span><small>URL to add</small></a>
+                <a class="social-link" data-profile-name="Facebook" data-profile-url="https://www.facebook.com/binsss20"><span>Facebook</span><small>URL to add</small></a>
+                <a class="social-link" data-profile-name="Telegram" data-profile-url="http://t.me/JOVIMAS"><span>Telegram</span><small>URL to add</small></a>
+              </div>
+            </div>
+          </div>
+          <div class="contact-message-panel">
+            <span class="contact-panel-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 6.5 12 13l9-6.5"/><rect x="3" y="5" width="18" height="14" rx="2"/></svg>
+            </span>
+            <p class="contact-panel-eyebrow">Have something in mind?</p>
+            <h3 class="contact-panel-title">Let's start a conversation.</h3>
+            <p class="contact-panel-copy">Have a question, an idea, or simply want to connect? Send me a message and I'll get back to you.</p>
+            <details class="contact-form-disclosure">
+              <summary class="gold-button contact-message-trigger" aria-controls="contact-form">
+                <span class="contact-trigger-label">Send us a message</span>
+                <span class="contact-trigger-dismiss">Hide message form</span>
+                <span class="button-arrow" aria-hidden="true">→</span>
+              </summary>
+              <form class="contact-form" id="contact-form" action="mailto:jv.samijon@gmail.com" method="post" enctype="text/plain">
+                <p class="form-eyebrow">Message details</p>
+                <div class="form-row">
+                  <label for="contact-name">Name</label>
+                  <input id="contact-name" name="name" type="text" autocomplete="name" maxlength="80" required>
+                </div>
+                <div class="form-row">
+                  <label for="contact-email">Email</label>
+                  <input id="contact-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+                </div>
+                <div class="form-row">
+                  <label for="contact-subject">Subject</label>
+                  <input id="contact-subject" name="subject" type="text" maxlength="120" required>
+                </div>
+                <div class="form-row">
+                  <label for="contact-message">Message</label>
+                  <textarea id="contact-message" name="message" rows="5" minlength="10" maxlength="3000" required></textarea>
+                </div>
+                <button class="gold-button contact-submit" type="submit">Prepare Email <span class="button-arrow" aria-hidden="true">→</span></button>
+                <p class="form-note" id="form-status" role="status" aria-live="polite">Submitting opens your email app with a draft; this site does not send messages directly.</p>
+              </form>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <p>Made with intention <span aria-hidden="true">·</span> John Vince Samijon</p>
+        <a href="#home">Back to top ↑</a>
+      </footer>
+    </div>
+  </main>
+  <div class="gold-butterfly" aria-hidden="true">
+    <svg viewBox="0 0 48 42" role="presentation">
+      <defs>
+        <linearGradient id="butterfly-gold" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#fff0bd"></stop>
+          <stop offset="0.48" stop-color="#d4af37"></stop>
+          <stop offset="1" stop-color="#9a7130"></stop>
+        </linearGradient>
+      </defs>
+      <g class="butterfly-wing butterfly-wing--left">
+        <path d="M23 19C18 10 8 4 5 8 1 12 7 22 17 24c2-1 4-2 6-5Z"></path>
+        <path d="M21 24c-7 0-14 3-13 9 2 6 10 5 14-6l-1-3Z"></path>
+      </g>
+      <g class="butterfly-wing butterfly-wing--right">
+        <path d="M25 19c5-9 15-15 18-11 4 4-2 14-12 16-2-1-4-2-6-5Z"></path>
+        <path d="M27 24c7 0 14 3 13 9-2 6-10 5-14-6l1-3Z"></path>
+      </g>
+      <path class="butterfly-body" d="M24 13c-3 4-3 14 0 19 3-5 3-15 0-19Z"></path>
+      <path class="butterfly-antenna" d="m23 15-4-5m6 5 4-5"></path>
+    </svg>
+  </div>
+  <dialog class="image-dialog" id="image-dialog" aria-label="Creator screenshot">
+    <button class="image-dialog-close" id="image-dialog-close" type="button" aria-label="Close image preview">×</button>
+    <img id="image-dialog-content" alt="Enlarged creator screenshot">
+  </dialog>
+</body>
+</html>
